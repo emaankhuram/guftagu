@@ -11,7 +11,7 @@ tags: [lora, urdu, bilingual, continual-pretraining, sft]
 
 A LoRA adapter for [Qwen/Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B), trained in two stages for bilingual Urdu–English chat.
 
-LLM semester project, NUST, December 2026: Muhammad Hunain Ashraf, Arfa Abdul Nasir, Emaan Afroz Khuram and Eshal Fatima.
+LLM semester project, NUST, December 2026: Muhammad Hunain Ashraf, Arfa Abdul Nasir, Emaan Afroz Khuram and Eshal Fatima. Code, data and report: https://github.com/emaankhuram/guftagu
 
 1. **Continual pre-training (CPT):** 12.0M tokens (80% Urdu, 20% English Wikipedia replay) over 5,860 updates. The Urdu text came from cleaned news, CC-100 and Urdu Wikipedia.
 2. **Supervised fine-tuning (SFT):** 4,800 ChatML examples (Urdu Instruct, UltraChat, translation, summaries and 400 Urdu follow-up turns) over 2,400 updates. Each answer ends with the base model's native `<|endoftext|>` token. The checkpoint with the lowest validation loss was kept.
