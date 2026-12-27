@@ -1,0 +1,51 @@
+{
+  "name": "eos80",
+  "judge": {
+    "judge_model": "Qwen/Qwen2.5-3B-Instruct",
+    "count": 60,
+    "mean_scores_1_to_5": {
+      "task_quality": 2.95,
+      "language_match": 2.966666666666667,
+      "clarity": 3.2333333333333334
+    },
+    "groups": {
+      "all": {
+        "task_quality": 2.95,
+        "language_match": 2.966666666666667,
+        "clarity": 3.2333333333333334
+      },
+      "qa": {
+        "task_quality": 2.7,
+        "language_match": 3.2,
+        "clarity": 3.25
+      },
+      "en": {
+        "task_quality": 3.3,
+        "language_match": 3.0,
+        "clarity": 3.533333333333333
+      },
+      "ur": {
+        "task_quality": 2.6,
+        "language_match": 2.933333333333333,
+        "clarity": 2.933333333333333
+      },
+      "summarization": {
+        "task_quality": 3.8,
+        "language_match": 3.75,
+        "clarity": 3.9
+      },
+      "translation": {
+        "task_quality": 2.35,
+        "language_match": 1.95,
+        "clarity": 2.55
+      }
+    },
+    "protocol": "Single anonymous candidate with reference; most probable digit 1–5 per criterion."
+  },
+  "chrf": {
+    "ur_to_en": 14.0,
+    "en_to_ur": 7.8,
+    "summary_en": 55.5,
+    "summary_ur": 61.8
+  }
+}

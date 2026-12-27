@@ -1,0 +1,16 @@
+{
+  "run": "cpt80",
+  "data": "data",
+  "runs": "runs",
+  "base": "Qwen/Qwen2.5-0.5B",
+  "steps": 250,
+  "batch": 2,
+  "length": 512,
+  "seed": 1337,
+  "inputs": {
+    "ur_train.jsonl": "444fa79fa32d4768e900f74add965c937cfb19c6cff80c2f7466c558b849b2ae",
+    "ur_val.jsonl": "6c27c8b120de3dabac68958411d219cc7dd9bfaaab1a1528de1617551ff29afe",
+    "en_train.jsonl": "6acebc40d6b0c55b0eed80c2c86ddd442e3b2bc759b41ebdea08f35828c36ab1",
+    "en_val.jsonl": "d6b8c5de038b1e15f913ca4609c0663c46930007457126e73036c1c100e490a3"
+  }
+}

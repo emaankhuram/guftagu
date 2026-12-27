@@ -1,0 +1,87 @@
+{
+  "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+  "name": "instruct",
+  "perplexity": {
+    "ur": {
+      "validation": {
+        "perplexity": 15.148040002201212,
+        "mean_nll": 2.7178711507939974,
+        "tokens": 41452,
+        "examples": 100,
+        "max_document_tokens": 512
+      },
+      "test": {
+        "perplexity": 15.683491457852293,
+        "mean_nll": 2.752608659640973,
+        "tokens": 41844,
+        "examples": 100,
+        "max_document_tokens": 512
+      }
+    },
+    "en": {
+      "validation": {
+        "perplexity": 12.4703773583696,
+        "mean_nll": 2.5233560205307612,
+        "tokens": 49070,
+        "examples": 100,
+        "max_document_tokens": 512
+      },
+      "test": {
+        "perplexity": 11.776384658496008,
+        "mean_nll": 2.4660962260671746,
+        "tokens": 49940,
+        "examples": 100,
+        "max_document_tokens": 512
+      }
+    }
+  },
+  "generations_file": "/kaggle/working/bilingual-qwen/evaluation/results/instruct.jsonl",
+  "judge": {
+    "judge_model": "Qwen/Qwen2.5-3B-Instruct",
+    "count": 60,
+    "mean_scores_1_to_5": {
+      "task_quality": 3.1333333333333333,
+      "language_match": 2.95,
+      "clarity": 3.433333333333333
+    },
+    "groups": {
+      "all": {
+        "task_quality": 3.1333333333333333,
+        "language_match": 2.95,
+        "clarity": 3.433333333333333
+      },
+      "qa": {
+        "task_quality": 2.8,
+        "language_match": 3.05,
+        "clarity": 3.25
+      },
+      "en": {
+        "task_quality": 3.8,
+        "language_match": 3.066666666666667,
+        "clarity": 4.066666666666666
+      },
+      "ur": {
+        "task_quality": 2.466666666666667,
+        "language_match": 2.8333333333333335,
+        "clarity": 2.8
+      },
+      "summarization": {
+        "task_quality": 3.4,
+        "language_match": 3.6,
+        "clarity": 3.65
+      },
+      "translation": {
+        "task_quality": 3.2,
+        "language_match": 2.2,
+        "clarity": 3.4
+      }
+    },
+    "protocol": "Single anonymous candidate with reference; most probable digit 1–5 per criterion."
+  },
+  "chrf": {
+    "ur_to_en": 17.8,
+    "en_to_ur": 7.7,
+    "summary_en": 55.4,
+    "summary_ur": 32.1
+  }
+}

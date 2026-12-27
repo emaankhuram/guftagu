@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+# Weights are on Hugging Face (app.py downloads them): https://huggingface.co/emaankhuram/guftagu
+model/adapter_model.safetensors
+# Large data is in the Google Drive folder linked from README.md
+v2/urdu-instruct.parquet
+urdu_bpe/
+rebuilt/
+v2/data/
+v2/baseline/

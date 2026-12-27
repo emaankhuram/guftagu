@@ -1,0 +1,9 @@
+{
+  "model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "device": "Tesla T4",
+  "parameter_dtype": "torch.float16",
+  "trainable_parameters": 540672,
+  "training_sequences": 500,
+  "input_tokens": 91720,
+  "supervised_tokens": 55665
+}

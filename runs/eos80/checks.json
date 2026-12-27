@@ -1,0 +1,34 @@
+[
+  {
+    "prompt": "Explain evaporation in two sentences.",
+    "response": "1. Evaporation is the process by which water changes from a liquid to a gas."
+  },
+  {
+    "prompt": "urdu mein btayen",
+    "response": "وہ ہمیشہ چھوٹا کے لئے گلی جاتی ہے۔"
+  },
+  {
+    "prompt": "پاکستان میں پانی بچانے کے تین طریقے بتائیں۔",
+    "response": "پاکستان کا پانی بچانا ہے اور اس کا تین طریقاں ہے۔"
+  },
+  {
+    "prompt": "Translate into Urdu: The children are reading books.",
+    "response": "کی کلمات کا اپنے کامیابی کرنا ہے۔"
+  },
+  {
+    "prompt": "Translate into English: میری بہن کل لاہور جائے گی۔",
+    "response": "My mother is very happy."
+  },
+  {
+    "prompt": "ایک جملے میں خلاصہ لکھیں۔ بارش کے باعث میچ رک گیا۔ دوپہر کو کھیل دوبارہ شروع ہوا۔",
+    "response": "بارش کے باعتبار، دوپہر میچ رک کو کھیلنے والے میں شروع ہوا ہے۔"
+  },
+  {
+    "prompt": "Summarize in one sentence: The train left later than planned. It still arrived on time.",
+    "response": "The train arrived on time despite leaving later than planned."
+  },
+  {
+    "prompt": "اگر چھ تھیلوں میں پانچ پانچ سیب ہوں تو کل کتنے سیب ہوں گے؟",
+    "response": "جواب: چھ تھے ہمیشہ 100 میں 200 میں سیب ہوتا ہے۔"
+  }
+]

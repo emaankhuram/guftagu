@@ -1,0 +1,16 @@
+{
+  "ur": {
+    "perplexity": 5.059405286907638,
+    "mean_nll": 1.621248944160228,
+    "tokens": 41452,
+    "examples": 100,
+    "max_document_tokens": 512
+  },
+  "en": {
+    "perplexity": 12.665700315284981,
+    "mean_nll": 2.5388975772494233,
+    "tokens": 49070,
+    "examples": 100,
+    "max_document_tokens": 512
+  }
+}

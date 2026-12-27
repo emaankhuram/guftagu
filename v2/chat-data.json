@@ -1,0 +1,12 @@
+{
+  "examples": 4800,
+  "source": "large-traversaal/urdu-instruct ef3bd1c37d13702335f57801d459f8c3818152c7 (CC BY-SA 4.0, Traversaal, filtered with adapted translation prompts and follow-ups), HuggingFaceH4/ultrachat_200k, bilingual summary templates",
+  "qa": 1650,
+  "generation": 450,
+  "reasoning": 200,
+  "to_ur": 900,
+  "to_en": 500,
+  "english": 500,
+  "followups": 400,
+  "summaries": 200
+}

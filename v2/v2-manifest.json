@@ -1,0 +1,21 @@
+{
+  "train.py": "4310782fd83aaf9e52a18781286e463c989cd0eec0127e0f055ce9e9e98f20e2",
+  "app.py": "dc9960290cf4a2942ed346fcf22102320cc0fa65ea497437dafe4b059fc18cc0",
+  "evaluate.py": "b454126658d9c39bea7ea32f7c57106bacc76ac224522c1b19c861c3ada20227",
+  "evaluation/judge.py": "3949d5ab7aacbbe7ec5eda5380f616bc8dee8f5ee52c2fc5ebbcfa01cd41a6d7",
+  "evaluation/prompts.jsonl": "2416ba85e509ebb5f281cbaf7ed8ff96679910135d45524f6456d105d719fcf9",
+  "requirements.txt": "e9180a09fecadd0671f59ef9b804c1f7eb93c8a4acf6ecddb934786dbc57d943",
+  "data/en_train.jsonl": "6acebc40d6b0c55b0eed80c2c86ddd442e3b2bc759b41ebdea08f35828c36ab1",
+  "data/en_val.jsonl": "d6b8c5de038b1e15f913ca4609c0663c46930007457126e73036c1c100e490a3",
+  "data/sft_val.jsonl": "97db7b668d9a90cbbaaa6e67bbb7a57438d3d8b199f30ac2bfcf98521b4bc83b",
+  "data/sft_train.jsonl": "77361b281df836945449b404b809bfa5d064851643a6dd1a7bd9dff7002ca78b",
+  "data/en_test.jsonl": "15f230ecdb90b26c90a06884813aba34a77e764f0a83932dbebfff8ce6148ceb",
+  "data/ur_train.jsonl": "9a02e8a3adb7a8a1a754435055044633d821fdd739505e64e2bca8436a8a112e",
+  "data/ur_val.jsonl": "6c27c8b120de3dabac68958411d219cc7dd9bfaaab1a1528de1617551ff29afe",
+  "data/ur_test.jsonl": "6dad26ee32fc38a1c43970c579299f2041065dc0217e573fb41620e0cc1fea55",
+  "corpus.json": "6ed10b641e4448ed6e5de6e7e909e9e54e32e60bfdaa8e4891c9506cce78e7f0",
+  "chat-data.json": "7f694b8220f4bae648d086bc58c3927b7ef1c2c1d38f35b78e69b0d0209602e3",
+  "baseline/sft80.jsonl": "7d1be51f9a3d7f7350b24b147762f42ae7ba0df3cfc6c0528cf355015a78a592",
+  "baseline/eos80.jsonl": "2bd498844653af8581e58a2280258a72fa44aa4baaa765856610dfd29e3b768d",
+  "checks.py": "a308dcdacfebbd8db43d8eeec8552b06fede65a2dd3d4d5a9d7c816e03c1e2d4"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "../Assignment 1/urdu_bpe/train-001.txt",
+  "tokenizer": "model/tokenizer.json",
+  "seed": 1337,
+  "method": "prepare.documents streams source records; seeded reservoir samples raw distinct records; prepare.clean and exact exclusion/dedup are applied to sampled records; seeded shuffle; retain rows until tokenizer token target is reached",
+  "target_tokens": 10200000,
+  "reservoir_size": 180000,
+  "source_documents_scanned": 1247487,
+  "reserved_exact_cleaned_texts": 25516,
+  "selected_documents": 14437,
+  "token_count": 10200107,
+  "sha256": "9a02e8a3adb7a8a1a754435055044633d821fdd739505e64e2bca8436a8a112e",
+  "reservoir_draws": 1247487
+}

@@ -1,0 +1,26 @@
+{
+  "sft80": {
+    "all": 2.7,
+    "qa": 2.4,
+    "en": 2.8,
+    "ur": 2.6,
+    "summarization": 3.45,
+    "translation": 2.25
+  },
+  "eos80": {
+    "all": 2.95,
+    "qa": 2.7,
+    "en": 3.3,
+    "ur": 2.6,
+    "summarization": 3.8,
+    "translation": 2.35
+  },
+  "v2": {
+    "all": 2.8666666666666667,
+    "qa": 2.9,
+    "en": 2.7666666666666666,
+    "ur": 2.966666666666667,
+    "summarization": 4.05,
+    "translation": 1.65
+  }
+}

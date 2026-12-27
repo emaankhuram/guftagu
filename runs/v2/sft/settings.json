@@ -1,0 +1,16 @@
+{
+  "run": "sft80",
+  "data": "data",
+  "runs": "runs",
+  "base": "Qwen/Qwen2.5-0.5B",
+  "steps": 2400,
+  "batch": 2,
+  "length": 512,
+  "seed": 1337,
+  "best": true,
+  "native_eos": true,
+  "inputs": {
+    "sft_train.jsonl": "77361b281df836945449b404b809bfa5d064851643a6dd1a7bd9dff7002ca78b",
+    "sft_val.jsonl": "97db7b668d9a90cbbaaa6e67bbb7a57438d3d8b199f30ac2bfcf98521b4bc83b"
+  }
+}
